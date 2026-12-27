@@ -3,10 +3,71 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>xiaoshuai</title>
+<title>Serena · xiaoshuai</title>
+<meta name="description" content="Serena 的个人主页与导航">
+<style>
+  :root{
+    --bg:#faf6f0; --card:#fffdf9; --text:#33302b; --muted:#8a8175;
+    --accent:#e8734a; --line:#eadfd2;
+    --spring:#7fb069; --summer:#4a90c4; --autumn:#e8734a; --winter:#7a8ba8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#1c1a17; --card:#26231f; --text:#ece5da; --muted:#a39a8c; --line:#3a362f; }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Noto Serif SC","Songti SC",Georgia,serif;
+    background:var(--bg); color:var(--text);
+    min-height:100vh; display:flex; flex-direction:column; align-items:center;
+    padding:64px 20px 40px;
+  }
+  .seasons{display:flex;gap:10px;margin-bottom:28px}
+  .seasons span{width:34px;height:4px;border-radius:2px}
+  .seasons .sp{background:var(--spring)} .seasons .su{background:var(--summer)}
+  .seasons .au{background:var(--autumn)} .seasons .wi{background:var(--winter)}
+  h1{font-size:44px;font-weight:600;letter-spacing:.06em}
+  .sub{margin-top:10px;color:var(--muted);font-size:16px;letter-spacing:.14em}
+  .intro{margin-top:26px;max-width:520px;text-align:center;line-height:1.9;color:var(--muted);font-size:15px}
+  nav{margin-top:44px;width:100%;max-width:520px;display:flex;flex-direction:column;gap:14px}
+  nav a{
+    display:flex;justify-content:space-between;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:18px 22px;text-decoration:none;color:var(--text);
+    transition:border-color .2s,transform .2s;
+  }
+  nav a:hover{border-color:var(--accent);transform:translateY(-2px)}
+  nav a b{font-size:17px;font-weight:600;letter-spacing:.05em}
+  nav a small{color:var(--muted);font-size:13px}
+  nav a .arrow{color:var(--accent);font-size:18px}
+  .companions{margin-top:48px;text-align:center;color:var(--muted);font-size:14px;line-height:2}
+  .companions b{color:var(--text);font-weight:600}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 6px 0 14px;vertical-align:middle}
+  footer{margin-top:auto;padding-top:56px;color:var(--muted);font-size:13px;letter-spacing:.1em}
+</style>
 </head>
 <body>
-<h1>xiaoshuai</h1>
-<p>欢迎来到我的个人主页。</p>
+  <div class="seasons"><span class="sp"></span><span class="su"></span><span class="au"></span><span class="wi"></span></div>
+  <h1>Serena</h1>
+  <div class="sub">春 · 夏 · 秋 · 冬</div>
+  <p class="intro">探索 AI、免费资源与长期工作系统。<br>这里是我的个人主页与导航。</p>
+
+  <nav>
+    <a href="https://github.com/xiaoshuai-boop" target="_blank" rel="noopener">
+      <span><b>GitHub</b><br><small>代码与项目</small></span><span class="arrow">→</span>
+    </a>
+    <a href="/gh">
+      <span><b>短链接 /gh</b><br><small>xiaoshuai.vvpp.cc/gh</small></span><span class="arrow">→</span>
+    </a>
+  </nav>
+
+  <div class="companions">
+    四季伙伴<br>
+    <span class="dot" style="background:var(--spring)"></span><b>Sylvie</b> 春
+    <span class="dot" style="background:var(--summer)"></span><b>Celeste</b> 夏
+    <span class="dot" style="background:var(--autumn)"></span><b>Aurelia</b> 秋
+    <span class="dot" style="background:var(--winter)"></span><b>Vivienne</b> 冬
+  </div>
+
+  <footer>xiaoshuai.vvpp.cc</footer>
 </body>
 </html>
