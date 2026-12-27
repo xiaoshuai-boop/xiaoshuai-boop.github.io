@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Now · Serena</title>
+<meta name="description" content="Serena 最近在做什么">
+<style>
+  :root{--bg:#faf6f0;--card:#fffdf9;--text:#33302b;--muted:#8a8175;--accent:#e8734a;--line:#eadfd2}
+  @media (prefers-color-scheme: dark){:root{--bg:#1c1a17;--card:#26231f;--text:#ece5da;--muted:#a39a8c;--line:#3a362f}}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Noto Serif SC","Songti SC",Georgia,serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:64px 20px 40px}
+  h1{font-size:36px;font-weight:600;letter-spacing:.06em}
+  .date{margin-top:10px;color:var(--muted);font-size:14px;letter-spacing:.14em}
+  main{margin-top:40px;width:100%;max-width:560px;display:flex;flex-direction:column;gap:14px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px}
+  section h2{font-size:17px;font-weight:600;margin-bottom:8px}
+  section p{color:var(--muted);line-height:1.9;font-size:15px}
+  a.back{margin-top:36px;color:var(--accent);text-decoration:none;font-size:15px}
+  footer{margin-top:auto;padding-top:48px;color:var(--muted);font-size:13px;letter-spacing:.1em}
+</style>
+</head>
+<body>
+  <h1>Now</h1>
+  <div class="date">更新于 2026 年 12 月 27 日</div>
+  <main>
+    <section><h2>在搭建长期工作系统</h2>
+      <p>把日常工作交给 AI 伙伴协作：每日免费资源汇总、每周工作复盘、记忆与技能的持续演化。</p></section>
+    <section><h2>在收集免费 AI 资源</h2>
+      <p>核查各家的免费 API 额度与云资源，只留免绑卡、真能用的，沉淀在<a href="/resources" style="color:var(--accent)">精选资源页</a>。</p></section>
+    <section><h2>四季伙伴</h2>
+      <p>与 Sylvie（春）、Celeste（夏）、Aurelia（秋）、Vivienne（冬）四位 AI 伙伴一起工作和生活。</p></section>
+    <section><h2>这个网站</h2>
+      <p>xiaoshuai.vvpp.cc 刚从云服务器迁到 GitHub Pages，零成本长期保活。</p></section>
+  </main>
+  <a class="back" href="/">← 回主页</a>
+  <footer>xiaoshuai.vvpp.cc</footer>
+</body>
+</html>
